@@ -1,0 +1,156 @@
+{
+  "project": "LinkedIn Organic Content Strategy for B2B SaaS",
+  "collected_at_utc": "2026-06-15T15:10:46Z",
+  "collection_date_label": "June 2026",
+  "collection_date": "2026-06-15",
+  "engine": "fetch_research.py",
+  "stats": {
+    "experts": 10,
+    "linkedin_files": 30,
+    "youtube_files": 10,
+    "http_probes": 40,
+    "http_ok": 20
+  },
+  "experts": [
+    {
+      "name": "Justin Welsh",
+      "slug": "justin-welsh",
+      "linkedin_url": "https://www.linkedin.com/in/justinwelsh/",
+      "website": "https://www.justinwelsh.me/",
+      "linkedin_files": [
+        "The Content OS (Operating System)",
+        "LinkedIn Text Post Template (Hook \u2192 Body \u2192 CTA)",
+        "The 1-1-1 Engagement Method"
+      ],
+      "youtube_files": [
+        "How I'd Grow on LinkedIn in 2025 (If I Had to Start Over)"
+      ]
+    },
+    {
+      "name": "Lara Acosta",
+      "slug": "lara-acosta",
+      "linkedin_url": "https://www.linkedin.com/in/laraacosta/",
+      "website": "https://www.laraacosta.com/",
+      "linkedin_files": [
+        "Personal Brand Pillars Framework",
+        "Carousel Anatomy (8-Slide Teaching Format)",
+        "Story-Sell Framework (Vulnerability \u2192 Lesson \u2192 Application)"
+      ],
+      "youtube_files": [
+        "How to Create LinkedIn Carousels That Get Saved"
+      ]
+    },
+    {
+      "name": "Nick Bennett",
+      "slug": "nick-bennett",
+      "linkedin_url": "https://www.linkedin.com/in/nickbennett/",
+      "website": "https://www.nickbennett.co/",
+      "linkedin_files": [
+        "Founder-Led LinkedIn for Pipeline (Not Vanity)",
+        "The 70-20-10 Content Mix for B2B",
+        "Employee Advocacy That Doesn't Feel Corporate"
+      ],
+      "youtube_files": [
+        "Founder-Led Growth: Using LinkedIn to Drive B2B Pipeline"
+      ]
+    },
+    {
+      "name": "Amanda Natividad",
+      "slug": "amanda-natividad",
+      "linkedin_url": "https://www.linkedin.com/in/amandanatividad/",
+      "website": "https://amandanat.co/",
+      "linkedin_files": [
+        "Zero-Click Content Framework",
+        "Audience Research \u2192 Content Brief Loop",
+        "Narrative Hooks for B2B (Problem \u2192 Insight \u2192 Implication)"
+      ],
+      "youtube_files": [
+        "Zero-Click Content: Marketing When Nobody Clicks"
+      ]
+    },
+    {
+      "name": "Chris Walker",
+      "slug": "chris-walker",
+      "linkedin_url": "https://www.linkedin.com/in/chwalken/",
+      "website": "https://www.refinelabs.com/",
+      "linkedin_files": [
+        "Dark Social & LinkedIn Attribution Reality",
+        "Demand Creation vs. Demand Capture",
+        "The LinkedIn Manifesto (Executive Visibility)"
+      ],
+      "youtube_files": [
+        "Dark Social: The Attribution Problem Killing B2B Marketing"
+      ]
+    },
+    {
+      "name": "Katelyn Bourgoin",
+      "slug": "katelyn-bourgoin",
+      "linkedin_url": "https://www.linkedin.com/in/katelyn-bourgoin/",
+      "website": "https://www.customerschool.io/",
+      "linkedin_files": [
+        "Jobs To Be Done (JTBD) for Content Hooks",
+        "4 Forces of Progress (Switching Triggers)",
+        "Customer Interview \u2192 Content Matrix"
+      ],
+      "youtube_files": [
+        "Use Jobs To Be Done to Write Better Marketing (Including LinkedIn)"
+      ]
+    },
+    {
+      "name": "Alex Hormozi",
+      "slug": "alex-hormozi",
+      "linkedin_url": "https://www.linkedin.com/in/alexhormozi/",
+      "website": "https://www.acquisition.com/",
+      "linkedin_files": [
+        "The Value Equation (Applied to B2B Offers)",
+        "Hook Library (Pattern Interrupts)",
+        "Content Units & Repetition Strategy"
+      ],
+      "youtube_files": [
+        "How I'd Build an Audience from Zero (Content Strategy)"
+      ]
+    },
+    {
+      "name": "Kevan Lee",
+      "slug": "kevan-lee",
+      "linkedin_url": "https://www.linkedin.com/in/kevanlee/",
+      "website": "https://kevanlee.com/",
+      "linkedin_files": [
+        "Content Calendar Architecture for Lean Teams",
+        "10x Repurposing Workflow",
+        "Authenticity vs. Automation on LinkedIn"
+      ],
+      "youtube_files": [
+        "Content Repurposing Strategies That Actually Work"
+      ]
+    },
+    {
+      "name": "Ross Simmonds",
+      "slug": "ross-simmonds",
+      "linkedin_url": "https://www.linkedin.com/in/rosssimmonds/",
+      "website": "https://foundationinc.co/",
+      "linkedin_files": [
+        "Create Once, Distribute Forever (CODF)",
+        "Research-Backed Post Framework (Stat \u2192 Story \u2192 Strategy)",
+        "Distribution-First Content Brief"
+      ],
+      "youtube_files": [
+        "B2B Content Distribution: Why Great Content Fails"
+      ]
+    },
+    {
+      "name": "Sahil Bloom",
+      "slug": "sahil-bloom",
+      "linkedin_url": "https://www.linkedin.com/in/sahilbloom/",
+      "website": "https://www.sahilbloom.com/",
+      "linkedin_files": [
+        "Framework Posts (Visual Mental Models)",
+        "Curiosity Loop Storytelling",
+        "The Learning Publicly Pillar"
+      ],
+      "youtube_files": [
+        "How to Write Viral Framework Posts (LinkedIn & Twitter)"
+      ]
+    }
+  ]
+}
